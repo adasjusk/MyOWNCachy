@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Id": "badorange-grayscale",
+        "Name": "Bad Orange - Grayscale",
+        "Description": "Drains saturation from every window.",
+        "Authors": [ { "Name": "vakarux" } ],
+        "License": "MIT",
+        "Version": "0.1",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+MimeType=all/allfiles;inode/directory;
+Actions=orangsign-sign;
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-Priority=TopLevel
+
+[Desktop Action orangsign-sign]
+Name=Sign this file with OrangSign cert
+Icon=orangsign
+Exec=sh -c "\"$HOME/.local/share/OrangStudio/OrangSign/orangsign\" --sign \"$@\"" _ %F

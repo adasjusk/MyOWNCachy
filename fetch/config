@@ -1,0 +1,18 @@
+# Use your fastfetch config (~/.config/fastfetch/config.jsonc) for the info panel.
+# Any edits you make to your fastfetch config will automatically show up here.
+use_fastfetch=1
+# Optional: point to a different fastfetch config file
+# fastfetch_config=~/.config/fastfetch/config.jsonc
+v_alignment=center
+os
+kernel
+packages
+display
+terminal
+wm
+---
+cpu
+gpu
+memory
+uptime
+colors

@@ -1,0 +1,13 @@
+[Extraction]
+openDestinationFolderAfterExtraction=true
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[MainWindow]
+StatusBar=Disabled
+splitterSizes=557,145
+
+[Viewer]
+StatusBar=Disabled

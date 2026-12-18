@@ -1,0 +1,10 @@
+[Keyboard]
+NumLock=0
+
+[Libinput][1133][16553][Logitech PRO X 2]
+PointerAcceleration=-0.400
+PointerAccelerationProfile=1
+
+[Mouse]
+cursorSize=20
+cursorTheme=Bibata-Modern-Ice

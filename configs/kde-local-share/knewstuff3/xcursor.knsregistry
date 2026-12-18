@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE khotnewstuff3>
+<hotnewstuffregistry>
+ <stuff category="107">
+  <name>Bibata Modern Ice</name>
+  <providerid>api.kde-look.org</providerid>
+  <author>Kaiz</author>
+  <homepage>https://store.kde.org/p/1197198</homepage>
+  <licence></licence>
+  <version>v2.0.7</version>
+  <rating>92</rating>
+  <downloads>480363</downloads>
+  <installedfile>$HOME/.icons/Bibata-Modern-Ice/*</installedfile>
+  <id>1197198</id>
+  <releasedate>2024-06-18</releasedate>
+  <summary>&lt;p>Bibata is one of the most popular cursors set in the Linux community so far and is now available for freely with multiple colors and size options for Windows as well. The aim of this project is to provide personalized cursors to users.&lt;br />&lt;br />Check &lt;a href="https://github.com/ful1e5/Bibata_Cursor">README.md&lt;/a> for installation, uninstallation, and personalize cursor sizes or colors.&lt;br />&lt;br />&lt;b>Bibata Styles:&lt;/b>&lt;br />- Bibata Modern: Round Edges Bibata Cursors&lt;br />- Bibata Original: Sharp Edges Bibata Cursors&lt;br />&lt;br />&lt;b>XCursor Sizes:&lt;/b>&lt;br />16x16, 20x20, 22x22, 24x24, 28x28, 32x32, 40x40, 48x48, 56x56, 64x64, 72x72, 80x80, 88x88, 96x96&lt;br />&lt;br />&lt;b>Windows Cursor Size:&lt;/b>&lt;br />- 16x16 - Small&lt;br />- 24x24 - Regular&lt;br />- 32x32 - Large&lt;br />- 48x48 - Extra Large&lt;br />&lt;br />&lt;b>How to Personalize Bibata&lt;/b>&lt;br />Visit &lt;a href="https://www.bibata.live">&lt;/a>&lt;a href="https://www.bibata.live">https://www.bibata.live&lt;/a> to personalize and download your own Bibata Cursor.&lt;br />&lt;br />&lt;b>License &amp;amp; Terms:&lt;/b>&lt;br />'Bibata_Cursor' is available under the terms of the 'GPL-3.0' license.&lt;/p></summary>
+  <changelog></changelog>
+  <preview>https://images.pling.com/cache/770x540-4/img/00/00/47/77/78/1197198/bibata-ice-modern1.png</preview>
+  <previewBig>https://images.pling.com/cache/770x540-4/img/00/00/47/77/78/1197198/bibata-ice-modern1.png</previewBig>
+  <tags>original-product,linux,gplv3,bibata,xcursor,windows,cursor,unix</tags>
+  <status>installed</status>
+ </stuff>
+ <stuff category="107">
+  <name>WhiteSur cursors</name>
+  <providerid>api.kde-look.org</providerid>
+  <author>vinceliuice</author>
+  <homepage>https://store.kde.org/p/1411743</homepage>
+  <licence></licence>
+  <version></version>
+  <rating>87</rating>
+  <downloads>1225883</downloads>
+  <installedfile>$HOME/.icons/WhiteSur-cursors/*</installedfile>
+  <id>1411743</id>
+  <releasedate>2020-08-12</releasedate>
+  <summary>&lt;p>WhiteSur cursors&lt;/p></summary>
+  <changelog></changelog>
+  <preview>https://images.pling.com/cache/770x540-4/img/00/00/32/24/44/1411743/f09b709b76cbcaa053dcb9a3c84d0ed845c25f24870a3af83977f89b43ca00da11b9.png</preview>
+  <previewBig>https://images.pling.com/cache/770x540-4/img/00/00/32/24/44/1411743/f09b709b76cbcaa053dcb9a3c84d0ed845c25f24870a3af83977f89b43ca00da11b9.png</previewBig>
+  <tags>original-product,gplv3,linux,cursor,unix</tags>
+  <status>installed</status>
+ </stuff>
+</hotnewstuffregistry>

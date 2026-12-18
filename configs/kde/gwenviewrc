@@ -1,0 +1,15 @@
+[General]
+LastTargetDir[$e]=file:$HOME/Pictures
+LastUsedVersion=210800
+SideBarPage=operations
+
+[MainWindow]
+MenuBar=Disabled
+
+[RedEyeReduction]
+RedEyeReductionDiameter=99
+
+[SideBar]
+InformationSplitterSizes=220,255
+IsVisible ViewMode=true
+SideBarSplitterSizes=210,1709

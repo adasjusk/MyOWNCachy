@@ -1,0 +1,5 @@
+[Favorites-org.kde.plasma.kickoff.favorites.instance-24-81fc33ea-7680-469b-afb8-d7c41b3140ba]
+ordering=applications:org.kde.dolphin.desktop,applications:kitty.desktop,applications:onlyoffice-desktopeditors.desktop,applications:steam.desktop,applications:github-desktop.desktop,applications:virt-manager.desktop,applications:orangplayer.desktop,applications:oranglauncher.desktop,applications:lt.oranges.orangtask.desktop,applications:com.microsoft.VSCode.desktop,applications:equibop.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-24-global]
+ordering=applications:org.kde.dolphin.desktop,applications:kitty.desktop,applications:onlyoffice-desktopeditors.desktop,applications:steam.desktop,applications:github-desktop.desktop,applications:virt-manager.desktop,applications:orangplayer.desktop,applications:oranglauncher.desktop,applications:lt.oranges.orangtask.desktop,applications:com.microsoft.VSCode.desktop,applications:equibop.desktop

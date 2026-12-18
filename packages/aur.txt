@@ -1,0 +1,12 @@
+connectiq-sdk-manager
+equibop-bin
+fetch-git
+millennium-bin
+mission-center-git
+orangcalc-bin
+orangchat-bin
+oranglauncher-bin
+orangplayer-bin
+rustdesk-bin
+xclicker
+yay-bin

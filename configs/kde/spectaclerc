@@ -1,0 +1,15 @@
+[Annotations]
+annotationToolType=11
+arrowStrokeColor=23,255,58
+textFont=Noto Sans,22,-1,0,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
+textFontColor=231,15,15
+
+[General]
+clipboardGroup=PostScreenshotCopyImage
+
+[ImageSave]
+imageCompressionQuality=88
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts
